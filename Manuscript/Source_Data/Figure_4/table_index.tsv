@@ -1,0 +1,7 @@
+table	source	rows
+ad_ricketts_km.tsv	Results/renal_followup/figure6C_km.tsv	881
+ad_ricketts_group_counts_logrank.tsv	Results/renal_followup/figure6C_counts.tsv	5
+e_ricketts_continuous_cox.tsv	Results/renal_followup/figure6C_cox.tsv	12
+f_targeted_vs_random_deletion.tsv	Results/renal_followup/figure6C_contrast.tsv	4
+g_remaining_vs_matched_random18.tsv	Results/round04/T2/matched18.tsv	5
+h_independent_cohorts.tsv	Results/round05/renal_endpoints.tsv | Results/three_cohorts/Sen2016/survival.tsv | Results/three_cohorts/SCANB/OS_models.tsv | Results/IMmotion150/PFS_models.tsv	18

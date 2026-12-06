@@ -1,0 +1,27 @@
+{
+  "recorded_utc": "2026-12-04T23:24:51.902755+00:00",
+  "stage": "before acquiring patient OS tables or fitting cohort models",
+  "sha256": {
+    "Data/derived/definitions/control_membership.tsv": "f2d6b941e37acb99b803d1777f789113b52dd20f876c55947ae1e816496697ea",
+    "Data/derived/definitions/panimmune_inventory.tsv": "2563f10df8396afce81043d7d64784eeb75fa1ac5faa134c6896a0700dd1f1ee",
+    "Data/derived/definitions/renal_panels.json": "73c3bd16b8c27dea22266d75aa6a6b4b581a13e683ca70898ed7884c6d74805c",
+    "Data/derived/definitions/set_counts.tsv": "e781e3383dedaf4e3f91c438ad96779532d3cd50ecca0f91b481baf0d8d896b2",
+    "Data/derived/definitions/source_membership.tsv": "54c3ce506de0b8b4e2e1d54e815e0df74d6407ac66649e04b97df42a7b09bae0",
+    "Data/derived/definitions/th2_provenance.tsv": "1eb2a6fae57fde1111bacca696bfe3809a55952ec9f98dd6215f82d152885e1a",
+    "Data/raw/HGNC/hgnc_complete_set.txt": "e6f1e245ac6bf195bb71f5b7f0f19f0eff29aebb566efa93a75caae8d0d90526",
+    "Data/raw/MSigDB/HALLMARK_E2F_TARGETS.json": "1727c427ae43864afcb6d1045bc5611cdaf6d3aa2222d187918307a23c7a5b9f",
+    "Data/raw/MSigDB/HALLMARK_G2M_CHECKPOINT.json": "4e979e1bd7679436356897b6204708499973a71f26a96b0df30e0173c2a2d9c6",
+    "Literature/Bindea2013/mmc1.pdf": "bd425003fa83da3e3f1d0d7e3ec031708f184fbae00e29d810c9c8d7b9814575",
+    "Literature/Charoentong2017/mmc1.pdf": "34aa87bd661dea2b57417e74e04a39ab9e6132b41ea4f6d1e8acff684dcc58b9",
+    "Literature/Charoentong2017/mmc2.xlsx": "f91d57f9b356b5b57af489c7bdbd42e026dabe0316318f622400a734acdfc0d0",
+    "Literature/Charoentong2017/mmc3.xlsx": "c4668ba0eafdbc88853e2f486a5278330cb3175ce4d44753f331a01b744db0c7",
+    "Literature/Ricketts2018/article_bioc.xml": "87d2524bc3b48fdcb309dfb57470cdc4e11b96bb363a7fb9095a79b02ad4654a",
+    "Literature/Ricketts2018/mmc5.xlsx": "3eac86a4a29a5b708020457020a7b05146f14ef757186a0b22f95c09e943c7d4",
+    "Literature/Senbabaoglu2016/article.xml": "c3c54cabcdca9f0617ddf37396d2bba41a80564fc1edef9960b919857ab3599d",
+    "Literature/Senbabaoglu2016/MOESM2.xlsx": "adf297d39ca8719f3aff0bcce6d47b036ff536782959d0b7bd739cd0e9cdb5bf",
+    "Literature/Thorsson2018/PanImmune_GeneSet_Definitions.xlsx": "8467634278ca461ec7d0512f9935c0b17faad844e3543bba70ebc9cc704dda1e",
+    "Protocol/renal_protocol_v1.md": "98dc360bb0feb258df821be2ebe8162e61e7f3c63910a2feeddc4331cceb76fa",
+    "Protocol/S09_立项书_v1.1.md": "63dbfa8013e8f38df88770d2e12e94e6d842f940c51db5c24146c4bac9fdcde6",
+    "Source code/definitions.py": "d21b5eeba4479899432fd6d611e4d3fe5e52ba258ad712220caeba15c3b44611"
+  }
+}

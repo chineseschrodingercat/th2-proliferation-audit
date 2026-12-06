@@ -1,0 +1,18 @@
+{
+  "utc": "2026-12-05T06:48:58.536403+00:00",
+  "state": "outcomes_unopened_pending_PI_approval",
+  "sha256": {
+    "Protocol/r05_P2.md": "99fc77634798e87d620c41041b2feb11d2d00a9c2f561ea4dd98253bf534b6e0",
+    "Protocol/r05_P2_access.tsv": "63a8dda20d3d76faabe80f0ac3cadbbb3093de361db1fa5ba85a1c89d5bae5da",
+    "Data/raw/R05/reference_access/LM22_OA.xlsx": "59f7c9b24aaa9d339350843d1c1f9b699cbd47315f460fb8be3e0a0c69129b4c",
+    "Data/raw/R05/reference_access/LM22_metadata.xlsx": "1ed4708c8ff5e200793a804097ad8014ea91266fa40c1f40b12c977a0c0d2ddb",
+    "Data/raw/R05/reference_access/MCPcounter_genes.txt": "408f6c5d02c8f9bd2f1599c598367881853520934f8ce398a4886a8b296922bb",
+    "Data/raw/R05/reference_access/C7_ImmuneSigDB.gmt": "b5a725afbc14a98b4ccfc1821fdcb76e4bc7fa44ffbebd4570c0aa7b0998c060",
+    "Data/raw/R05/reference_access/DICE_downloads.html": "a1137e979f3473199562801f2ccb8f08039217ee24ec16a6696bb1b1e408c88f",
+    "Data/raw/R05/reference_access/DICE_CD4_NAIVE.csv": "94692f4d6ca8ea92bb4a37dd1d52607b174c1654316001c6d4e732789bec8820",
+    "Data/raw/R05/reference_access/DICE_CD4_STIM.csv": "beaa9ab1497d176b1eb27580549ce1354a039f9c33abc0620f544764763d9f75",
+    "Data/raw/R05/reference_access/DICE_CD8_NAIVE.csv": "e9a4828d5cb0227cd45e8ba6df635a1db30268dbb1deef039d88d5128e2dd86c",
+    "Data/raw/R05/reference_access/DICE_CD8_STIM.csv": "99284b9a14c7562d48f944010f92c7b5999f6bd76df02989c0da9a29c90a0198",
+    "Data/raw/R05/reference_access/DICE_mean_tpm_merged.csv": "64fc332c46802d927352b56d4737a41f8aa6552f30451eebf521476ebd7d87f5"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "utc": "2026-12-05T07:24:22.379171+00:00",
+  "sha256": {
+    "Protocol/r06_extension.md": "bce88a68f16991a15eccdb4f74c9a38e4da1ee68381a4ff9775dc4e2cca28897",
+    "Protocol/r05_P2.md": "99fc77634798e87d620c41041b2feb11d2d00a9c2f561ea4dd98253bf534b6e0",
+    "Protocol/r05_P2_lock.json": "9ad3b7d01d3983078b6d6af44fc1bf28c9440975a083ef4c63f0c370da48e765",
+    "Protocol/r05_analysis.md": "d8c71d2d22483096906d56b5a7207b665617c34c3c1214e578885a00ff2f5699",
+    "Protocol/r05_signature_targets_corrected.tsv": "5f0d4ca064f068ad94ac4a4cb56139488cf5c1ec5008d54162a0c16600777210",
+    "Protocol/r05_mapping_correction_lock.json": "6607e4e85dbc6eacb70f73b4f14e70b30640a95c30ebe9d702b10ccfbc15417f"
+  }
+}

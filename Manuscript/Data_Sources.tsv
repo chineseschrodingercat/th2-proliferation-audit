@@ -1,0 +1,35 @@
+publication_key	identifier	url
+Ricketts2018	PanKidney Firehose 2016-01-28 RNA-seq	https://gdac.broadinstitute.org/runs/stddata__2016_01_28/data/KIPAN/20160128/
+Senbabaoglu2016	KIRC Firehose 2015-02-04 RNA-seq and mutation files	https://gdac.broadinstitute.org/runs/stddata__2015_02_04/data/KIRC/20150204/
+Thorsson2018	GDC PanImmune publication dataset	https://gdc.cancer.gov/about-data/publications/panimmune
+Thorsson2018	GDC EB++ expression 3586c0da-64d0-4b74-a449-5ff4d9136611	https://api.gdc.cancer.gov/data/3586c0da-64d0-4b74-a449-5ff4d9136611
+Liu2018	GDC TCGA-CDR 1b5f413e-a8d1-4d10-92eb-7c4ae739ed81	https://api.gdc.cancer.gov/data/1b5f413e-a8d1-4d10-92eb-7c4ae739ed81
+Sato2013	E-MTAB-1980	https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-1980
+Brueffer2018	GSE96058	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE96058
+McDermott2018	cBioPortal rcc_iatlas_immotion150_2018	https://www.cbioportal.org/study/summary?id=rcc_iatlas_immotion150_2018
+McDermott2018	NCT01984242	https://clinicaltrials.gov/study/NCT01984242
+Wu2021	GSE176078	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE176078
+Goel2017	GSE99060	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE99060
+Goel2026	GSE307843	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE307843
+Knudsen2020	GSE145316	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE145316
+Palbo2026	GSE297939	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE297939
+Hafner2019	GSE125215	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE125215
+Ma2017	GSE93204	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE93204
+Zhang2021	GSE159115	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE159115
+Pelka2021	GSE178341	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE178341
+Kim2020	GSE131907	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE131907
+PDAC2023	GSE242230	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE242230
+HCC2022	GSE149614	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE149614
+HNSCC2023	GSE181919	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE181919
+GBM2026	CELLxGENE dataset 8f3cb9c4-38d5-4b9c-b309-bcccd76d0075, frozen H5AD	https://datasets.cellxgene.cziscience.com/b840a9b5-0dbf-4760-969f-8bb73c19b87b.h5ad
+CSCC2020	GSE144236	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE144236
+PRADsource	CELLxGENE dataset 881e0e6b-a185-45f1-9b56-81606e91e7ff, frozen H5AD	https://datasets.cellxgene.cziscience.com/68b23fda-7191-46a5-8870-819feca3e66e.h5ad
+PRADsource	EGA source EGAS00001008332	https://ega-archive.org/studies/EGAS00001008332
+DepMap24Q4	DepMap 24Q4 Public v1	https://plus.figshare.com/articles/dataset/DepMap_24Q4_Public/27993248/1
+Schmiedel2018	DICE download catalogue	https://dice-database.org/downloads
+Godec2016	MSigDB v2025.1.Hs C7 ImmuneSigDB GMT	https://data.broadinstitute.org/gsea-msigdb/msigdb/release/2025.1.Hs/c7.immunesigdb.v2025.1.Hs.symbols.gmt
+Liberzon2015	MSigDB HALLMARK_E2F_TARGETS	https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS.html
+GO2023	MSigDB GOBP_CELL_CYCLE	https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/GOBP_CELL_CYCLE.html
+GBM2026	CELLxGENE GBM collection 384e373e-4db1-4605-812f-d9da7cfd246f	https://cellxgene.cziscience.com/collections/384e373e-4db1-4605-812f-d9da7cfd246f
+PRADsource	CELLxGENE PRAD collection bdac7a53-fe34-4f04-8c46-f9bd5297c099	https://cellxgene.cziscience.com/collections/bdac7a53-fe34-4f04-8c46-f9bd5297c099
+Wu2021	Broad Single Cell Portal SCP1039	https://singlecell.broadinstitute.org/single_cell/study/SCP1039

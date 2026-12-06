@@ -1,0 +1,11 @@
+{
+  "independent_cohort_signature_source_checks": 1321,
+  "correlations_independently_checked": 2708,
+  "max_tracking_rho_error": 5.551115123125783e-16,
+  "independent_native_ssGSEA_signatures_per_cohort": 364,
+  "P3_R2_via_linear_regression": 132,
+  "P3_largest_R2_error": 1.2212453270876722e-15,
+  "P3_independently_recomputed_gene_correlations": 660,
+  "P3_largest_gene_rho_error": 5.551115123125783e-16,
+  "independent_pooled_bootstrap_CI_checks": 5
+}

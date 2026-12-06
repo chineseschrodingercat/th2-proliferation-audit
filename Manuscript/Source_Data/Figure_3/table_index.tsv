@@ -1,0 +1,6 @@
+table	source	rows
+a_drug_effects.tsv	Results/cdk46/contrasts.tsv | Results/cdk46/external_T47D.tsv | Results/round04/T5/GSE145316_effects.tsv	16
+a_prespecified_U3_ratio.tsv	Results/cdk46/contrasts.tsv | Results/cdk46/external_T47D.tsv | Results/round04/T5/GSE145316_effects.tsv	4
+b_RB1_isogenic_effects.tsv	Results/cdk46/contrasts.tsv | Results/round04/T5/GSE145316_effects.tsv | Results/cdk46/RB1_interaction.tsv | Results/round04/T5/GSE145316_interactions.tsv	8
+c_neopalana_paired_changes.tsv	Results/round04/T5/Neo_pairs.tsv	68
+cd_neopalana_summary.tsv	Results/round04/T5/Neo_results.tsv	5

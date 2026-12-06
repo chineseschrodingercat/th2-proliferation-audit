@@ -1,0 +1,9 @@
+{
+  "tie_permutation_check": "pass",
+  "GSEApy_version": "1.3.2",
+  "GSEApy_no_ties_max_absolute_ES_difference": 1.1368683772161603e-13,
+  "KIRC_checked_models": 7,
+  "KIRC_checked_patients": 508,
+  "KIRC_Cox_cross_implementation_max_absolute_beta_difference": 4.996003610813204e-16,
+  "all_20_cohort_panel_combinations_have_full_coverage": true
+}

@@ -1,0 +1,17 @@
+{
+  "search_date": "2026-12-05",
+  "queries": 17,
+  "occurrences": 428,
+  "distinct_reports": 400,
+  "occurrences_by_resource": {
+    "Europe PMC full text": 76,
+    "PubMed": 323,
+    "bioRxiv": 24,
+    "medRxiv": 5
+  },
+  "commented_studies": 27,
+  "source_records": 29,
+  "source_records_with_local_fulltext": 27,
+  "detailed_sources_in_database_search": 15,
+  "verification": "Original response ID sets, record counts, deduplication keys, every available full-text checksum and XML article DOI verified independently."
+}

@@ -1,0 +1,9 @@
+signature	reference	assay	patients	rho
+Bindea_S1|T cells	target	paired_pseudobulk	24	0.914782608695652
+Bindea_S1|T cells	target	real_bulk	24	0.4843478260869564
+Bindea_S1|T cells	malignant_E2F	paired_pseudobulk	18	0.0835913312693498
+Bindea_S1|T cells	malignant_E2F	real_bulk	18	0.4819401444788441
+Bindea_S1|Th2 cells	target	paired_pseudobulk	24	0.1104347826086956
+Bindea_S1|Th2 cells	target	real_bulk	24	0.248695652173913
+Bindea_S1|Th2 cells	malignant_E2F	paired_pseudobulk	18	0.7027863777089782
+Bindea_S1|Th2 cells	malignant_E2F	real_bulk	18	0.5789473684210527

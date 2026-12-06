@@ -1,0 +1,34 @@
+cancer	CDR_OS	CDR_PFI	selected
+ACC	✓	✓	PFI
+BLCA	✓	✓	PFI
+BRCA	✓ *	✓	PFI
+CESC	✓	✓	PFI
+CHOL	✓	✓	PFI
+COAD	✓	✓	PFI
+DLBC	X	✓ *	PFI
+ESCA	✓	✓	PFI
+GBM	✓	✓	PFI
+HNSC	✓	✓	PFI
+KICH	✓ *	✓ *	PFI
+KIRC	✓	✓	PFI
+KIRP	✓	✓	PFI
+LAML	✓	NA	OS
+LGG	✓ *	✓	PFI
+LIHC	✓	✓	PFI
+LUAD	✓	✓	PFI
+LUSC	✓	✓	PFI
+MESO	✓	✓	PFI
+OV	✓	✓	PFI
+PAAD	✓	✓	PFI
+PCPG	×	×	none
+PRAD	✓ *	✓	PFI
+READ	✓ *	✓	PFI
+SARC	✓	✓	PFI
+SKCM	✓	✓	PFI
+STAD	✓	✓	PFI
+TGCT	×	✓	PFI
+THCA	✓ *	✓	PFI
+THYM	×	✓	PFI
+UCEC	✓	✓	PFI
+UCS	✓	✓	PFI
+UVM	✓	✓	PFI

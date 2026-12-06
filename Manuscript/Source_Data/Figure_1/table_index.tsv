@@ -1,0 +1,5 @@
+table	source	rows
+a_signature_provenance.tsv	Data/derived/definitions/th2_provenance.tsv	111
+b_gene_membership.tsv	Data/derived/definitions/th2_provenance.tsv	26
+c_tcga_e2f_correlations.tsv	Results/round04/T1/paircorr.tsv	99
+d_depmap_e2f_correlations.tsv	Results/round04/T4/DepMap_lineage.tsv	69

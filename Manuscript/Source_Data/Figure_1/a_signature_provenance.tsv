@@ -1,0 +1,112 @@
+source	set	original	location	probe	entrez	in_source_rnaseq	approved	mapping
+Bindea_S1	Th2 cells	PMCH	PDF p29	206942_s_at	5367.0		PMCH	entrez
+Bindea_S1	Th2 cells	AHI1	PDF p29	220841_s_at	54806.0		AHI1	entrez
+Bindea_S1	Th2 cells	PTGIS	PDF p29	208131_s_at	5740.0		PTGIS	entrez
+Bindea_S1	Th2 cells	AHI1	PDF p29	220842_at	54806.0		AHI1	entrez
+Bindea_S1	Th2 cells	CXCR6	PDF p29	211469_s_at	10663.0		CXCR6	entrez
+Bindea_S1	Th2 cells	EVI5	PDF p29	209717_at	7813.0		EVI5	entrez
+Bindea_S1	Th2 cells	AHI1	PDF p29	221569_at	54806.0		AHI1	entrez
+Bindea_S1	Th2 cells	IL26	PDF p29	221111_at	55801.0		IL26	entrez
+Bindea_S1	Th2 cells	MB	PDF p29	204179_at	4151.0		MB	entrez
+Bindea_S1	Th2 cells	NEIL3	PDF p29	219502_at	55247.0		NEIL3	entrez
+Bindea_S1	Th2 cells	GSTA4	PDF p29	202967_at	2941.0		GSTA4	entrez
+Bindea_S1	Th2 cells	PHEX	PDF p29	210617_at	5251.0		PHEX	entrez
+Bindea_S1	Th2 cells	SMAD2	PDF p29	203076_s_at	4087.0		SMAD2	entrez
+Bindea_S1	Th2 cells	CENPF	PDF p29	209172_s_at	1063.0		CENPF	entrez
+Bindea_S1	Th2 cells	ANK1	PDF p29	208353_x_at	286.0		ANK1	entrez
+Bindea_S1	Th2 cells	ADCY1	PDF p29	213245_at	107.0		ADCY1	entrez
+Bindea_S1	Th2 cells	AI582773	PDF p29	214373_at	728210.0			unmapped
+Bindea_S1	Th2 cells	LAIR2	PDF p29	207509_s_at	3904.0		LAIR2	entrez
+Bindea_S1	Th2 cells	SNRPD1	PDF p29	202691_at	6632.0		SNRPD1	entrez
+Bindea_S1	Th2 cells	CXCR6	PDF p29	206974_at	10663.0		CXCR6	entrez
+Bindea_S1	Th2 cells	MICAL2	PDF p29	212472_at	9645.0		MICAL2	entrez
+Bindea_S1	Th2 cells	DHFR	PDF p29	202534_x_at	1719.0		DHFR	entrez
+Bindea_S1	Th2 cells	SMAD2	PDF p29	203077_s_at	4087.0		SMAD2	entrez
+Bindea_S1	Th2 cells	WDHD1	PDF p29	204728_s_at	11169.0		WDHD1	entrez
+Bindea_S1	Th2 cells	BIRC5	PDF p29	210334_x_at	332.0		BIRC5	entrez
+Bindea_S1	Th2 cells	DHFR	PDF p29	48808_at	1719.0		DHFR	entrez
+Bindea_S1	Th2 cells	SLC39A14	PDF p29	212110_at	23516.0		SLC39A14	entrez
+Bindea_S1	Th2 cells	HELLS	PDF p29	220085_at	3070.0		HELLS	entrez
+Bindea_S1	Th2 cells	LIMA1	PDF p29	217892_s_at	51474.0		LIMA1	entrez
+Bindea_S1	Th2 cells	CDC25C	PDF p29	205167_s_at	995.0		CDC25C	entrez
+Bindea_S1	Th2 cells	CDC7	PDF p29	204510_at	8317.0		CDC7	entrez
+Bindea_S1	Th2 cells	GATA3	PDF p29	209602_s_at	2625.0		GATA3	entrez
+Senbabaoglu_S1	Th2 cells	ADCY1	Table S1:486			YES	ADCY1	approved
+Senbabaoglu_S1	Th2 cells	AHI1	Table S1:487			YES	AHI1	approved
+Senbabaoglu_S1	Th2 cells	ANK1	Table S1:488			YES	ANK1	approved
+Senbabaoglu_S1	Th2 cells	BIRC5	Table S1:489			YES	BIRC5	approved
+Senbabaoglu_S1	Th2 cells	CDC25C	Table S1:490			YES	CDC25C	approved
+Senbabaoglu_S1	Th2 cells	CDC7	Table S1:491			YES	CDC7	approved
+Senbabaoglu_S1	Th2 cells	CENPF	Table S1:492			YES	CENPF	approved
+Senbabaoglu_S1	Th2 cells	CXCR6	Table S1:493			YES	CXCR6	approved
+Senbabaoglu_S1	Th2 cells	DHFR	Table S1:494			YES	DHFR	approved
+Senbabaoglu_S1	Th2 cells	EVI5	Table S1:495			YES	EVI5	approved
+Senbabaoglu_S1	Th2 cells	GATA3	Table S1:496			YES	GATA3	approved
+Senbabaoglu_S1	Th2 cells	GSTA4	Table S1:497			YES	GSTA4	approved
+Senbabaoglu_S1	Th2 cells	HELLS	Table S1:498			YES	HELLS	approved
+Senbabaoglu_S1	Th2 cells	IL26	Table S1:499			YES	IL26	approved
+Senbabaoglu_S1	Th2 cells	LAIR2	Table S1:500			YES	LAIR2	approved
+Senbabaoglu_S1	Th2 cells	LIMA1	Table S1:501			YES	LIMA1	approved
+Senbabaoglu_S1	Th2 cells	MB	Table S1:502			YES	MB	approved
+Senbabaoglu_S1	Th2 cells	MICAL2	Table S1:503			YES	MICAL2	approved
+Senbabaoglu_S1	Th2 cells	NEIL3	Table S1:504			YES	NEIL3	approved
+Senbabaoglu_S1	Th2 cells	PHEX	Table S1:505			YES	PHEX	approved
+Senbabaoglu_S1	Th2 cells	PMCH	Table S1:506			YES	PMCH	approved
+Senbabaoglu_S1	Th2 cells	PTGIS	Table S1:507			YES	PTGIS	approved
+Senbabaoglu_S1	Th2 cells	SLC39A14	Table S1:508			YES	SLC39A14	approved
+Senbabaoglu_S1	Th2 cells	SMAD2	Table S1:509			YES	SMAD2	approved
+Senbabaoglu_S1	Th2 cells	SNRPD1	Table S1:510			YES	SNRPD1	approved
+Senbabaoglu_S1	Th2 cells	WDHD1	Table S1:511			YES	WDHD1	approved
+Ricketts_S4	Th2_Cells	PMCH	Table S4:R28C5				PMCH	approved
+Ricketts_S4	Th2_Cells	AHI1	Table S4:R28C6				AHI1	approved
+Ricketts_S4	Th2_Cells	PTGIS	Table S4:R28C7				PTGIS	approved
+Ricketts_S4	Th2_Cells	CXCR6	Table S4:R28C8				CXCR6	approved
+Ricketts_S4	Th2_Cells	EVI5	Table S4:R28C9				EVI5	approved
+Ricketts_S4	Th2_Cells	IL26	Table S4:R28C10				IL26	approved
+Ricketts_S4	Th2_Cells	MB	Table S4:R28C11				MB	approved
+Ricketts_S4	Th2_Cells	NEIL3	Table S4:R28C12				NEIL3	approved
+Ricketts_S4	Th2_Cells	GSTA4	Table S4:R28C13				GSTA4	approved
+Ricketts_S4	Th2_Cells	PHEX	Table S4:R28C14				PHEX	approved
+Ricketts_S4	Th2_Cells	SMAD2	Table S4:R28C15				SMAD2	approved
+Ricketts_S4	Th2_Cells	CENPF	Table S4:R28C16				CENPF	approved
+Ricketts_S4	Th2_Cells	ANK1	Table S4:R28C17				ANK1	approved
+Ricketts_S4	Th2_Cells	ADCY1	Table S4:R28C18				ADCY1	approved
+Ricketts_S4	Th2_Cells		Table S4:R28C19					placeholder
+Ricketts_S4	Th2_Cells	LAIR2	Table S4:R28C20				LAIR2	approved
+Ricketts_S4	Th2_Cells	SNRPD1	Table S4:R28C21				SNRPD1	approved
+Ricketts_S4	Th2_Cells	MICAL2	Table S4:R28C22				MICAL2	approved
+Ricketts_S4	Th2_Cells	DHFR	Table S4:R28C23				DHFR	approved
+Ricketts_S4	Th2_Cells	WDHD1	Table S4:R28C24				WDHD1	approved
+Ricketts_S4	Th2_Cells	BIRC5	Table S4:R28C25				BIRC5	approved
+Ricketts_S4	Th2_Cells	SLC39A14	Table S4:R28C26				SLC39A14	approved
+Ricketts_S4	Th2_Cells	HELLS	Table S4:R28C27				HELLS	approved
+Ricketts_S4	Th2_Cells	LIMA1	Table S4:R28C28				LIMA1	approved
+Ricketts_S4	Th2_Cells	CDC25C	Table S4:R28C29				CDC25C	approved
+Ricketts_S4	Th2_Cells	CDC7	Table S4:R28C30				CDC7	approved
+Ricketts_S4	Th2_Cells	GATA3	Table S4:R28C31				GATA3	approved
+PanImmune	Th2 cells	ADCY1	Genes:4529				ADCY1	approved
+PanImmune	Th2 cells	AHI1	Genes:4530				AHI1	approved
+PanImmune	Th2 cells	ANK1	Genes:4531				ANK1	approved
+PanImmune	Th2 cells	BIRC5	Genes:4532				BIRC5	approved
+PanImmune	Th2 cells	CDC25C	Genes:4533				CDC25C	approved
+PanImmune	Th2 cells	CDC7	Genes:4534				CDC7	approved
+PanImmune	Th2 cells	CENPF	Genes:4535				CENPF	approved
+PanImmune	Th2 cells	CXCR6	Genes:4536				CXCR6	approved
+PanImmune	Th2 cells	DHFR	Genes:4537				DHFR	approved
+PanImmune	Th2 cells	EVI5	Genes:4538				EVI5	approved
+PanImmune	Th2 cells	GATA3	Genes:4539				GATA3	approved
+PanImmune	Th2 cells	GSTA4	Genes:4540				GSTA4	approved
+PanImmune	Th2 cells	HELLS	Genes:4541				HELLS	approved
+PanImmune	Th2 cells	IL26	Genes:4542				IL26	approved
+PanImmune	Th2 cells	LAIR2	Genes:4543				LAIR2	approved
+PanImmune	Th2 cells	LIMA1	Genes:4544				LIMA1	approved
+PanImmune	Th2 cells	MB	Genes:4545				MB	approved
+PanImmune	Th2 cells	MICAL2	Genes:4546				MICAL2	approved
+PanImmune	Th2 cells	NEIL3	Genes:4547				NEIL3	approved
+PanImmune	Th2 cells	PHEX	Genes:4548				PHEX	approved
+PanImmune	Th2 cells	PMCH	Genes:4549				PMCH	approved
+PanImmune	Th2 cells	PTGIS	Genes:4550				PTGIS	approved
+PanImmune	Th2 cells	SLC39A14	Genes:4551				SLC39A14	approved
+PanImmune	Th2 cells	SMAD2	Genes:4552				SMAD2	approved
+PanImmune	Th2 cells	SNRPD1	Genes:4553				SNRPD1	approved
+PanImmune	Th2 cells	WDHD1	Genes:4554				WDHD1	approved

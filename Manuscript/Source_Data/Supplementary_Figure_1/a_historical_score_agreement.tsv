@@ -1,0 +1,2 @@
+input	panel	n	members	spearman	pearson	affine_intercept	affine_slope	affine_RMSE
+KIRC_HiSeqV2	Th2_full	529	26	0.999510144062878	0.999690986971682	0.0003600709034779	5.48513212434964e-05	0.0006867927625672

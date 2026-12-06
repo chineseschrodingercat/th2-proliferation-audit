@@ -1,0 +1,15 @@
+{
+  "ten_cancer": {
+    "cohort_signature_sources": 3300,
+    "independent_native_patient_correlations": 3300,
+    "original_four_tracking_rows_reproduced": 30576,
+    "independent_pooled_CIs": 10
+  },
+  "P2": {
+    "independent_dataset_signature_ssGSEA_and_rho": 8,
+    "independent_signature_endpoint_medians": 168,
+    "primary_pair_records_checked": 2,
+    "endpoint_estimable_source_clusters": 0,
+    "independent_DICE_coverage_checks": 240
+  }
+}

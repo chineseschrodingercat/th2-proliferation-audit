@@ -1,0 +1,73 @@
+label	group	cohort
+Bcell	BP	renal
+Endo	SV	renal
+Endo_ACKR1	SV	renal
+Endo_PLVAP	SV	renal
+Macro	MY	renal
+Macro_MKI67	MY	renal
+Mast	GR	renal
+Peri	SV	renal
+Plasma	BP	renal
+Tcell	TNK	renal
+Tcell_CD8	TNK	renal
+Tumor	MAL	renal
+ua	OTHER	renal
+vSMC	SV	renal
+B-cells|B cells Memory	BP	breast
+B-cells|B cells Naive	BP	breast
+CAFs|CAFs MSC iCAF-like	SV	breast
+CAFs|CAFs myCAF-like	SV	breast
+Cancer Epithelial|Cancer Basal SC	MAL	breast
+Cancer Epithelial|Cancer Cycling	MAL	breast
+Cancer Epithelial|Cancer Her2 SC	MAL	breast
+Cancer Epithelial|Cancer LumA SC	MAL	breast
+Cancer Epithelial|Cancer LumB SC	MAL	breast
+Endothelial|Endothelial ACKR1	SV	breast
+Endothelial|Endothelial CXCL12	SV	breast
+Endothelial|Endothelial Lymphatic LYVE1	SV	breast
+Endothelial|Endothelial RGS5	SV	breast
+Myeloid|Cycling_Myeloid	MY	breast
+Myeloid|DCs	MY	breast
+Myeloid|Macrophage	MY	breast
+Myeloid|Monocyte	MY	breast
+Normal Epithelial|Luminal Progenitors	OTHER	breast
+Normal Epithelial|Mature Luminal	OTHER	breast
+Normal Epithelial|Myoepithelial	OTHER	breast
+PVL|Cycling PVL	SV	breast
+PVL|PVL Differentiated	SV	breast
+PVL|PVL Immature	SV	breast
+Plasmablasts|Plasmablasts	BP	breast
+T-cells|Cycling T-cells	TNK	breast
+T-cells|NK cells	TNK	breast
+T-cells|NKT cells	TNK	breast
+T-cells|T cells CD4+	TNK	breast
+T-cells|T cells CD8+	TNK	breast
+B	BP	CRC
+DC	MY	CRC
+Endo	SV	CRC
+Epi	OTHER	CRC
+Epi_isT	MAL	CRC
+Fibro	SV	CRC
+Granulo	GR	CRC
+ILC	OIMM	CRC
+Macro	MY	CRC
+Mast	GR	CRC
+Mono	MY	CRC
+NK	TNK	CRC
+Peri	SV	CRC
+Plasma	BP	CRC
+Schwann	OTHER	CRC
+SmoothMuscle	SV	CRC
+TCD4	TNK	CRC
+TCD8	TNK	CRC
+TZBTB16	TNK	CRC
+Tgd	TNK	CRC
+B lymphocytes	BP	LUAD
+Endothelial cells	SV	LUAD
+Epithelial cells	OTHER	LUAD
+Epithelial cells_tumor	MAL	LUAD
+Fibroblasts	SV	LUAD
+MAST cells	GR	LUAD
+Myeloid cells	MY	LUAD
+NK cells	TNK	LUAD
+T lymphocytes	TNK	LUAD

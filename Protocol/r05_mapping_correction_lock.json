@@ -1,0 +1,8 @@
+{
+  "utc": "2026-12-05T06:57:08.914350+00:00",
+  "sha256": {
+    "Protocol/r05_signature_targets_corrected.tsv": "5f0d4ca064f068ad94ac4a4cb56139488cf5c1ec5008d54162a0c16600777210",
+    "Protocol/r05_target_correction.md": "b0a9e736bf7519108a9eda9ba179e864bee8acbac2e82c350b00e02494550818",
+    "Source code/r05_correct_targets.py": "b88584d6778bd811f43872c0254838e25e2652e6d2eea356d5845f0408fa9f95"
+  }
+}

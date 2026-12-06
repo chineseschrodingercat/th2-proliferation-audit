@@ -1,0 +1,16 @@
+{
+  "matched_Wu": 24,
+  "Wu_malignant_evaluable": 18,
+  "max_Wu_spearman_error": 9.80118763926896e-17,
+  "Sen_MAF_files_recounted": 417,
+  "exact_2016_intersection": 415,
+  "SATO_patients": 101,
+  "SCANB_primaries": 3273,
+  "verified_repeat_pairs": 136,
+  "cross_implementation_HR_errors": {
+    "KIRC_DSS": 7.535010393411312e-10,
+    "SATO_public_OS": 3.1530333899354446e-14,
+    "SCANB_OS": 4.440892098500626e-16
+  },
+  "independent_CCC_error": 9.992007221626409e-16
+}

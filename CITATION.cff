@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite this repository and the original studies underlying any public datasets you reuse."
+title: "A widely used T helper 2 signature tracks cancer cell proliferation in tumour transcriptomes"
+version: "1.0.0"
+date-released: 2026-12-05
+authors:
+  - family-names: Liu
+    given-names: Minhao
+    email: minhliu@ttu.edu
+    affiliation: "Department of Chemistry and Biochemistry, Texas Tech University"
+repository-code: "https://github.com/chineseschrodingercat/th2-proliferation-audit"
+license: MIT

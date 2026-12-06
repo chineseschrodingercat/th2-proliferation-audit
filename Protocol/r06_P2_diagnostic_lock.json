@@ -1,0 +1,9 @@
+{
+  "utc": "2026-12-05T07:45:14.512496+00:00",
+  "diagnostic_only": true,
+  "sha256": {
+    "Protocol/r06_P2_coverage_diagnostic.md": "67dbecda2d6bc2b92ea3603c40a27ac9d6ade0df119402bcf294882328e7cace",
+    "Protocol/r06_P2_exposure_lock.json": "53faa2c19ccabaf8fcba71701b739f9542af64a7962c2808bf9b39fcb0745db8",
+    "Results/round06/P2/verification.json": "973659663b58ec01591c6582e780f07001e1b5bc24c813a616ce13447bc0d884"
+  }
+}

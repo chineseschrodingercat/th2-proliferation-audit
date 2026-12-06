@@ -1,0 +1,12 @@
+{
+  "Ricketts_RNA_patients": 839,
+  "recovered_previous_missing": 23,
+  "independent_logrank_comparisons": 30,
+  "max_logrank_p_difference": 1.887379141862766e-15,
+  "targeted_draws_and_matched_sets": 2000,
+  "single_cell_patients_recounted": 8,
+  "RB1_interactions_checked": 10,
+  "max_interaction_difference": 6.139089236967266e-12,
+  "IMmotion150_HR_difference": 7.993605777301127e-15,
+  "IMmotion150_patients": 263
+}

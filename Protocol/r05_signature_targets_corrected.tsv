@@ -1,0 +1,365 @@
+signature	family	source_name	identity_signature	cell_type	target
+Bindea_S1|B cells	Bindea_S1	B cells	True	B cells	BP
+Bindea_S1|CD8 T cells	Bindea_S1	CD8 T cells	True	CD8 T cells	TNK
+Bindea_S1|Cytotoxic cells	Bindea_S1	Cytotoxic cells	True	Cytotoxic cells	TNK
+Bindea_S1|DC	Bindea_S1	DC	True	DC	MY
+Bindea_S1|Eosinophils	Bindea_S1	Eosinophils	True	Eosinophils	GR
+Bindea_S1|Macrophages	Bindea_S1	Macrophages	True	Macrophages	MY
+Bindea_S1|Mast cells	Bindea_S1	Mast cells	True	Mast cells	GR
+Bindea_S1|NK CD56bright cells	Bindea_S1	NK CD56bright cells	True	NK CD56bright cells	TNK
+Bindea_S1|NK CD56dim cells	Bindea_S1	NK CD56dim cells	True	NK CD56dim cells	TNK
+Bindea_S1|NK cells	Bindea_S1	NK cells	True	NK cells	TNK
+Bindea_S1|Neutrophils	Bindea_S1	Neutrophils	True	Neutrophils	GR
+Bindea_S1|T cells	Bindea_S1	T cells	True	T cells	TNK
+Bindea_S1|T helper cells	Bindea_S1	T helper cells	True	T helper cells	TNK
+Bindea_S1|TFH	Bindea_S1	TFH	True	TFH	TNK
+Bindea_S1|TReg	Bindea_S1	TReg	True	TReg	TNK
+Bindea_S1|Tcm	Bindea_S1	Tcm	True	Tcm	TNK
+Bindea_S1|Tem	Bindea_S1	Tem	True	Tem	TNK
+Bindea_S1|Tgd	Bindea_S1	Tgd	True	Tgd	TNK
+Bindea_S1|Th1 cells	Bindea_S1	Th1 cells	True	Th1 cells	TNK
+Bindea_S1|Th17 cells	Bindea_S1	Th17 cells	True	Th17 cells	TNK
+Bindea_S1|Th2 cells	Bindea_S1	Th2 cells	True	Th2 cells	TNK
+Bindea_S1|aDC	Bindea_S1	aDC	True	aDC	MY
+Bindea_S1|iDC	Bindea_S1	iDC	True	iDC	MY
+Bindea_S1|pDC	Bindea_S1	pDC	True	pDC	MY
+Charoentong_S6|Activated B cell	Charoentong_S6	Activated B cell	True	Activated B cell	BP
+Charoentong_S6|Activated CD4 T cell	Charoentong_S6	Activated CD4 T cell	True	Activated CD4 T cell	TNK
+Charoentong_S6|Activated CD8 T cell	Charoentong_S6	Activated CD8 T cell	True	Activated CD8 T cell	TNK
+Charoentong_S6|Activated dendritic cell	Charoentong_S6	Activated dendritic cell	True	Activated dendritic cell	MY
+Charoentong_S6|CD56bright natural killer cell	Charoentong_S6	CD56bright natural killer cell	True	CD56bright natural killer cell	TNK
+Charoentong_S6|CD56dim natural killer cell	Charoentong_S6	CD56dim natural killer cell	True	CD56dim natural killer cell	TNK
+Charoentong_S6|Central memory CD4 T cell	Charoentong_S6	Central memory CD4 T cell	True	Central memory CD4 T cell	TNK
+Charoentong_S6|Central memory CD8 T cell	Charoentong_S6	Central memory CD8 T cell	True	Central memory CD8 T cell	TNK
+Charoentong_S6|Effector memeory CD4 T cell	Charoentong_S6	Effector memeory CD4 T cell	True	Effector memeory CD4 T cell	TNK
+Charoentong_S6|Effector memeory CD8 T cell	Charoentong_S6	Effector memeory CD8 T cell	True	Effector memeory CD8 T cell	TNK
+Charoentong_S6|Eosinophil	Charoentong_S6	Eosinophil	True	Eosinophil	GR
+Charoentong_S6|Gamma delta T cell	Charoentong_S6	Gamma delta T cell	True	Gamma delta T cell	TNK
+Charoentong_S6|Immature  B cell	Charoentong_S6	Immature  B cell	True	Immature  B cell	BP
+Charoentong_S6|Immature dendritic cell	Charoentong_S6	Immature dendritic cell	True	Immature dendritic cell	MY
+Charoentong_S6|MDSC	Charoentong_S6	MDSC	True	MDSC	NR
+Charoentong_S6|Macrophage	Charoentong_S6	Macrophage	True	Macrophage	MY
+Charoentong_S6|Mast cell	Charoentong_S6	Mast cell	True	Mast cell	GR
+Charoentong_S6|Memory B cell	Charoentong_S6	Memory B cell	True	Memory B cell	BP
+Charoentong_S6|Monocyte	Charoentong_S6	Monocyte	True	Monocyte	MY
+Charoentong_S6|Natural killer T cell	Charoentong_S6	Natural killer T cell	True	Natural killer T cell	TNK
+Charoentong_S6|Natural killer cell	Charoentong_S6	Natural killer cell	True	Natural killer cell	TNK
+Charoentong_S6|Neutrophil	Charoentong_S6	Neutrophil	True	Neutrophil	GR
+Charoentong_S6|Plasmacytoid dendritic cell	Charoentong_S6	Plasmacytoid dendritic cell	True	Plasmacytoid dendritic cell	MY
+Charoentong_S6|Regulatory T cell	Charoentong_S6	Regulatory T cell	True	Regulatory T cell	TNK
+Charoentong_S6|T follicular helper cell	Charoentong_S6	T follicular helper cell	True	T follicular helper cell	TNK
+Charoentong_S6|Type 1 T helper cell	Charoentong_S6	Type 1 T helper cell	True	Type 1 T helper cell	TNK
+Charoentong_S6|Type 17 T helper cell	Charoentong_S6	Type 17 T helper cell	True	Type 17 T helper cell	TNK
+Charoentong_S6|Type 2 T helper cell	Charoentong_S6	Type 2 T helper cell	True	Type 2 T helper cell	TNK
+PanImmune|B cells	PanImmune	B cells	True	B cells	BP
+PanImmune|CD8 T cells	PanImmune	CD8 T cells	True	CD8 T cells	TNK
+PanImmune|Cytotoxic cells	PanImmune	Cytotoxic cells	True	Cytotoxic cells	TNK
+PanImmune|DC	PanImmune	DC	True	DC	MY
+PanImmune|Eosinophils	PanImmune	Eosinophils	True	Eosinophils	GR
+PanImmune|Macrophages	PanImmune	Macrophages	True	Macrophages	MY
+PanImmune|Mast cells	PanImmune	Mast cells	True	Mast cells	GR
+PanImmune|NK CD56bright cells	PanImmune	NK CD56bright cells	True	NK CD56bright cells	TNK
+PanImmune|NK CD56dim cells	PanImmune	NK CD56dim cells	True	NK CD56dim cells	TNK
+PanImmune|NK cells	PanImmune	NK cells	True	NK cells	TNK
+PanImmune|Neutrophils	PanImmune	Neutrophils	True	Neutrophils	GR
+PanImmune|T cells	PanImmune	T cells	True	T cells	TNK
+PanImmune|T helper cells	PanImmune	T helper cells	True	T helper cells	TNK
+PanImmune|Tcm cells	PanImmune	Tcm cells	True	Tcm cells	TNK
+PanImmune|Tem cells	PanImmune	Tem cells	True	Tem cells	TNK
+PanImmune|Tfh cells	PanImmune	Tfh cells	True	Tfh cells	TNK
+PanImmune|Tgd cells	PanImmune	Tgd cells	True	Tgd cells	TNK
+PanImmune|Th1 cells	PanImmune	Th1 cells	True	Th1 cells	TNK
+PanImmune|Th17 cells	PanImmune	Th17 cells	True	Th17 cells	TNK
+PanImmune|Th2 cells	PanImmune	Th2 cells	True	Th2 cells	TNK
+PanImmune|Treg cells	PanImmune	Treg cells	True	Treg cells	TNK
+PanImmune|aDC	PanImmune	aDC	True	aDC	MY
+PanImmune|iDC	PanImmune	iDC	True	iDC	MY
+PanImmune|pDC	PanImmune	pDC	True	pDC	MY
+xCell|B-cells%FANTOM%1.txt	xCell	B-cells%FANTOM%1.txt	True	B-cells	BP
+xCell|B-cells%FANTOM%2.txt	xCell	B-cells%FANTOM%2.txt	True	B-cells	BP
+xCell|B-cells%FANTOM%3.txt	xCell	B-cells%FANTOM%3.txt	True	B-cells	BP
+xCell|B-cells%HPCA%1.txt	xCell	B-cells%HPCA%1.txt	True	B-cells	BP
+xCell|B-cells%HPCA%2.txt	xCell	B-cells%HPCA%2.txt	True	B-cells	BP
+xCell|B-cells%HPCA%3.txt	xCell	B-cells%HPCA%3.txt	True	B-cells	BP
+xCell|B-cells%NOVERSHTERN%1.txt	xCell	B-cells%NOVERSHTERN%1.txt	True	B-cells	BP
+xCell|B-cells%NOVERSHTERN%2.txt	xCell	B-cells%NOVERSHTERN%2.txt	True	B-cells	BP
+xCell|B-cells%NOVERSHTERN%3.txt	xCell	B-cells%NOVERSHTERN%3.txt	True	B-cells	BP
+xCell|Basophils%FANTOM%1.txt	xCell	Basophils%FANTOM%1.txt	True	Basophils	GR
+xCell|Basophils%FANTOM%2.txt	xCell	Basophils%FANTOM%2.txt	True	Basophils	GR
+xCell|Basophils%FANTOM%3.txt	xCell	Basophils%FANTOM%3.txt	True	Basophils	GR
+xCell|Basophils%NOVERSHTERN%1.txt	xCell	Basophils%NOVERSHTERN%1.txt	True	Basophils	GR
+xCell|Basophils%NOVERSHTERN%2.txt	xCell	Basophils%NOVERSHTERN%2.txt	True	Basophils	GR
+xCell|Basophils%NOVERSHTERN%3.txt	xCell	Basophils%NOVERSHTERN%3.txt	True	Basophils	GR
+xCell|CD4+ T-cells%BLUEPRINT%1.txt	xCell	CD4+ T-cells%BLUEPRINT%1.txt	True	CD4+ T-cells	TNK
+xCell|CD4+ T-cells%BLUEPRINT%2.txt	xCell	CD4+ T-cells%BLUEPRINT%2.txt	True	CD4+ T-cells	TNK
+xCell|CD4+ T-cells%BLUEPRINT%3.txt	xCell	CD4+ T-cells%BLUEPRINT%3.txt	True	CD4+ T-cells	TNK
+xCell|CD4+ T-cells%FANTOM%1.txt	xCell	CD4+ T-cells%FANTOM%1.txt	True	CD4+ T-cells	TNK
+xCell|CD4+ T-cells%FANTOM%2.txt	xCell	CD4+ T-cells%FANTOM%2.txt	True	CD4+ T-cells	TNK
+xCell|CD4+ T-cells%FANTOM%3.txt	xCell	CD4+ T-cells%FANTOM%3.txt	True	CD4+ T-cells	TNK
+xCell|CD4+ T-cells%HPCA%1.txt	xCell	CD4+ T-cells%HPCA%1.txt	True	CD4+ T-cells	TNK
+xCell|CD4+ T-cells%HPCA%2.txt	xCell	CD4+ T-cells%HPCA%2.txt	True	CD4+ T-cells	TNK
+xCell|CD4+ T-cells%HPCA%3.txt	xCell	CD4+ T-cells%HPCA%3.txt	True	CD4+ T-cells	TNK
+xCell|CD4+ Tcm%BLUEPRINT%1.txt	xCell	CD4+ Tcm%BLUEPRINT%1.txt	True	CD4+ Tcm	TNK
+xCell|CD4+ Tcm%BLUEPRINT%2.txt	xCell	CD4+ Tcm%BLUEPRINT%2.txt	True	CD4+ Tcm	TNK
+xCell|CD4+ Tcm%BLUEPRINT%3.txt	xCell	CD4+ Tcm%BLUEPRINT%3.txt	True	CD4+ Tcm	TNK
+xCell|CD4+ Tcm%HPCA%1.txt	xCell	CD4+ Tcm%HPCA%1.txt	True	CD4+ Tcm	TNK
+xCell|CD4+ Tcm%HPCA%2.txt	xCell	CD4+ Tcm%HPCA%2.txt	True	CD4+ Tcm	TNK
+xCell|CD4+ Tcm%HPCA%3.txt	xCell	CD4+ Tcm%HPCA%3.txt	True	CD4+ Tcm	TNK
+xCell|CD4+ Tcm%NOVERSHTERN%1.txt	xCell	CD4+ Tcm%NOVERSHTERN%1.txt	True	CD4+ Tcm	TNK
+xCell|CD4+ Tcm%NOVERSHTERN%2.txt	xCell	CD4+ Tcm%NOVERSHTERN%2.txt	True	CD4+ Tcm	TNK
+xCell|CD4+ Tcm%NOVERSHTERN%3.txt	xCell	CD4+ Tcm%NOVERSHTERN%3.txt	True	CD4+ Tcm	TNK
+xCell|CD4+ Tem%BLUEPRINT%1.txt	xCell	CD4+ Tem%BLUEPRINT%1.txt	True	CD4+ Tem	TNK
+xCell|CD4+ Tem%BLUEPRINT%2.txt	xCell	CD4+ Tem%BLUEPRINT%2.txt	True	CD4+ Tem	TNK
+xCell|CD4+ Tem%BLUEPRINT%3.txt	xCell	CD4+ Tem%BLUEPRINT%3.txt	True	CD4+ Tem	TNK
+xCell|CD4+ Tem%HPCA%1.txt	xCell	CD4+ Tem%HPCA%1.txt	True	CD4+ Tem	TNK
+xCell|CD4+ Tem%HPCA%2.txt	xCell	CD4+ Tem%HPCA%2.txt	True	CD4+ Tem	TNK
+xCell|CD4+ Tem%HPCA%3.txt	xCell	CD4+ Tem%HPCA%3.txt	True	CD4+ Tem	TNK
+xCell|CD4+ Tem%NOVERSHTERN%1.txt	xCell	CD4+ Tem%NOVERSHTERN%1.txt	True	CD4+ Tem	TNK
+xCell|CD4+ Tem%NOVERSHTERN%2.txt	xCell	CD4+ Tem%NOVERSHTERN%2.txt	True	CD4+ Tem	TNK
+xCell|CD4+ Tem%NOVERSHTERN%3.txt	xCell	CD4+ Tem%NOVERSHTERN%3.txt	True	CD4+ Tem	TNK
+xCell|CD4+ memory T-cells%FANTOM%1.txt	xCell	CD4+ memory T-cells%FANTOM%1.txt	True	CD4+ memory T-cells	TNK
+xCell|CD4+ memory T-cells%FANTOM%2.txt	xCell	CD4+ memory T-cells%FANTOM%2.txt	True	CD4+ memory T-cells	TNK
+xCell|CD4+ memory T-cells%FANTOM%3.txt	xCell	CD4+ memory T-cells%FANTOM%3.txt	True	CD4+ memory T-cells	TNK
+xCell|CD4+ memory T-cells%IRIS%1.txt	xCell	CD4+ memory T-cells%IRIS%1.txt	True	CD4+ memory T-cells	TNK
+xCell|CD4+ memory T-cells%IRIS%2.txt	xCell	CD4+ memory T-cells%IRIS%2.txt	True	CD4+ memory T-cells	TNK
+xCell|CD4+ memory T-cells%IRIS%3.txt	xCell	CD4+ memory T-cells%IRIS%3.txt	True	CD4+ memory T-cells	TNK
+xCell|CD4+ naive T-cells%FANTOM%1.txt	xCell	CD4+ naive T-cells%FANTOM%1.txt	True	CD4+ naive T-cells	TNK
+xCell|CD4+ naive T-cells%FANTOM%2.txt	xCell	CD4+ naive T-cells%FANTOM%2.txt	True	CD4+ naive T-cells	TNK
+xCell|CD4+ naive T-cells%FANTOM%3.txt	xCell	CD4+ naive T-cells%FANTOM%3.txt	True	CD4+ naive T-cells	TNK
+xCell|CD4+ naive T-cells%HPCA%1.txt	xCell	CD4+ naive T-cells%HPCA%1.txt	True	CD4+ naive T-cells	TNK
+xCell|CD4+ naive T-cells%HPCA%2.txt	xCell	CD4+ naive T-cells%HPCA%2.txt	True	CD4+ naive T-cells	TNK
+xCell|CD4+ naive T-cells%HPCA%3.txt	xCell	CD4+ naive T-cells%HPCA%3.txt	True	CD4+ naive T-cells	TNK
+xCell|CD4+ naive T-cells%IRIS%1.txt	xCell	CD4+ naive T-cells%IRIS%1.txt	True	CD4+ naive T-cells	TNK
+xCell|CD4+ naive T-cells%IRIS%2.txt	xCell	CD4+ naive T-cells%IRIS%2.txt	True	CD4+ naive T-cells	TNK
+xCell|CD4+ naive T-cells%IRIS%3.txt	xCell	CD4+ naive T-cells%IRIS%3.txt	True	CD4+ naive T-cells	TNK
+xCell|CD4+ naive T-cells%NOVERSHTERN%1.txt	xCell	CD4+ naive T-cells%NOVERSHTERN%1.txt	True	CD4+ naive T-cells	TNK
+xCell|CD4+ naive T-cells%NOVERSHTERN%2.txt	xCell	CD4+ naive T-cells%NOVERSHTERN%2.txt	True	CD4+ naive T-cells	TNK
+xCell|CD4+ naive T-cells%NOVERSHTERN%3.txt	xCell	CD4+ naive T-cells%NOVERSHTERN%3.txt	True	CD4+ naive T-cells	TNK
+xCell|CD8+ T-cells%BLUEPRINT%1.txt	xCell	CD8+ T-cells%BLUEPRINT%1.txt	True	CD8+ T-cells	TNK
+xCell|CD8+ T-cells%BLUEPRINT%2.txt	xCell	CD8+ T-cells%BLUEPRINT%2.txt	True	CD8+ T-cells	TNK
+xCell|CD8+ T-cells%BLUEPRINT%3.txt	xCell	CD8+ T-cells%BLUEPRINT%3.txt	True	CD8+ T-cells	TNK
+xCell|CD8+ T-cells%FANTOM%1.txt	xCell	CD8+ T-cells%FANTOM%1.txt	True	CD8+ T-cells	TNK
+xCell|CD8+ T-cells%FANTOM%2.txt	xCell	CD8+ T-cells%FANTOM%2.txt	True	CD8+ T-cells	TNK
+xCell|CD8+ T-cells%FANTOM%3.txt	xCell	CD8+ T-cells%FANTOM%3.txt	True	CD8+ T-cells	TNK
+xCell|CD8+ T-cells%HPCA%1.txt	xCell	CD8+ T-cells%HPCA%1.txt	True	CD8+ T-cells	TNK
+xCell|CD8+ T-cells%HPCA%2.txt	xCell	CD8+ T-cells%HPCA%2.txt	True	CD8+ T-cells	TNK
+xCell|CD8+ T-cells%HPCA%3.txt	xCell	CD8+ T-cells%HPCA%3.txt	True	CD8+ T-cells	TNK
+xCell|CD8+ T-cells%IRIS%1.txt	xCell	CD8+ T-cells%IRIS%1.txt	True	CD8+ T-cells	TNK
+xCell|CD8+ T-cells%IRIS%2.txt	xCell	CD8+ T-cells%IRIS%2.txt	True	CD8+ T-cells	TNK
+xCell|CD8+ T-cells%IRIS%3.txt	xCell	CD8+ T-cells%IRIS%3.txt	True	CD8+ T-cells	TNK
+xCell|CD8+ T-cells%NOVERSHTERN%1.txt	xCell	CD8+ T-cells%NOVERSHTERN%1.txt	True	CD8+ T-cells	TNK
+xCell|CD8+ T-cells%NOVERSHTERN%2.txt	xCell	CD8+ T-cells%NOVERSHTERN%2.txt	True	CD8+ T-cells	TNK
+xCell|CD8+ T-cells%NOVERSHTERN%3.txt	xCell	CD8+ T-cells%NOVERSHTERN%3.txt	True	CD8+ T-cells	TNK
+xCell|CD8+ Tcm%BLUEPRINT%1.txt	xCell	CD8+ Tcm%BLUEPRINT%1.txt	True	CD8+ Tcm	TNK
+xCell|CD8+ Tcm%BLUEPRINT%2.txt	xCell	CD8+ Tcm%BLUEPRINT%2.txt	True	CD8+ Tcm	TNK
+xCell|CD8+ Tcm%BLUEPRINT%3.txt	xCell	CD8+ Tcm%BLUEPRINT%3.txt	True	CD8+ Tcm	TNK
+xCell|CD8+ Tcm%HPCA%1.txt	xCell	CD8+ Tcm%HPCA%1.txt	True	CD8+ Tcm	TNK
+xCell|CD8+ Tcm%HPCA%2.txt	xCell	CD8+ Tcm%HPCA%2.txt	True	CD8+ Tcm	TNK
+xCell|CD8+ Tcm%HPCA%3.txt	xCell	CD8+ Tcm%HPCA%3.txt	True	CD8+ Tcm	TNK
+xCell|CD8+ Tcm%NOVERSHTERN%1.txt	xCell	CD8+ Tcm%NOVERSHTERN%1.txt	True	CD8+ Tcm	TNK
+xCell|CD8+ Tcm%NOVERSHTERN%2.txt	xCell	CD8+ Tcm%NOVERSHTERN%2.txt	True	CD8+ Tcm	TNK
+xCell|CD8+ Tcm%NOVERSHTERN%3.txt	xCell	CD8+ Tcm%NOVERSHTERN%3.txt	True	CD8+ Tcm	TNK
+xCell|CD8+ Tem%BLUEPRINT%1.txt	xCell	CD8+ Tem%BLUEPRINT%1.txt	True	CD8+ Tem	TNK
+xCell|CD8+ Tem%BLUEPRINT%2.txt	xCell	CD8+ Tem%BLUEPRINT%2.txt	True	CD8+ Tem	TNK
+xCell|CD8+ Tem%BLUEPRINT%3.txt	xCell	CD8+ Tem%BLUEPRINT%3.txt	True	CD8+ Tem	TNK
+xCell|CD8+ Tem%HPCA%1.txt	xCell	CD8+ Tem%HPCA%1.txt	True	CD8+ Tem	TNK
+xCell|CD8+ Tem%HPCA%2.txt	xCell	CD8+ Tem%HPCA%2.txt	True	CD8+ Tem	TNK
+xCell|CD8+ Tem%HPCA%3.txt	xCell	CD8+ Tem%HPCA%3.txt	True	CD8+ Tem	TNK
+xCell|CD8+ Tem%NOVERSHTERN%1.txt	xCell	CD8+ Tem%NOVERSHTERN%1.txt	True	CD8+ Tem	TNK
+xCell|CD8+ Tem%NOVERSHTERN%2.txt	xCell	CD8+ Tem%NOVERSHTERN%2.txt	True	CD8+ Tem	TNK
+xCell|CD8+ Tem%NOVERSHTERN%3.txt	xCell	CD8+ Tem%NOVERSHTERN%3.txt	True	CD8+ Tem	TNK
+xCell|CD8+ naive T-cells%HPCA%1.txt	xCell	CD8+ naive T-cells%HPCA%1.txt	True	CD8+ naive T-cells	TNK
+xCell|CD8+ naive T-cells%HPCA%2.txt	xCell	CD8+ naive T-cells%HPCA%2.txt	True	CD8+ naive T-cells	TNK
+xCell|CD8+ naive T-cells%HPCA%3.txt	xCell	CD8+ naive T-cells%HPCA%3.txt	True	CD8+ naive T-cells	TNK
+xCell|CLP%BLUEPRINT%1.txt	xCell	CLP%BLUEPRINT%1.txt	True	CLP	NR
+xCell|CLP%BLUEPRINT%2.txt	xCell	CLP%BLUEPRINT%2.txt	True	CLP	NR
+xCell|CLP%BLUEPRINT%3.txt	xCell	CLP%BLUEPRINT%3.txt	True	CLP	NR
+xCell|CMP%BLUEPRINT%1.txt	xCell	CMP%BLUEPRINT%1.txt	True	CMP	NR
+xCell|CMP%BLUEPRINT%2.txt	xCell	CMP%BLUEPRINT%2.txt	True	CMP	NR
+xCell|CMP%BLUEPRINT%3.txt	xCell	CMP%BLUEPRINT%3.txt	True	CMP	NR
+xCell|CMP%HPCA%1.txt	xCell	CMP%HPCA%1.txt	True	CMP	NR
+xCell|CMP%HPCA%2.txt	xCell	CMP%HPCA%2.txt	True	CMP	NR
+xCell|CMP%HPCA%3.txt	xCell	CMP%HPCA%3.txt	True	CMP	NR
+xCell|CMP%NOVERSHTERN%1.txt	xCell	CMP%NOVERSHTERN%1.txt	True	CMP	NR
+xCell|CMP%NOVERSHTERN%2.txt	xCell	CMP%NOVERSHTERN%2.txt	True	CMP	NR
+xCell|CMP%NOVERSHTERN%3.txt	xCell	CMP%NOVERSHTERN%3.txt	True	CMP	NR
+xCell|Class-switched memory B-cells%BLUEPRINT%1.txt	xCell	Class-switched memory B-cells%BLUEPRINT%1.txt	True	Class-switched memory B-cells	BP
+xCell|Class-switched memory B-cells%BLUEPRINT%2.txt	xCell	Class-switched memory B-cells%BLUEPRINT%2.txt	True	Class-switched memory B-cells	BP
+xCell|Class-switched memory B-cells%BLUEPRINT%3.txt	xCell	Class-switched memory B-cells%BLUEPRINT%3.txt	True	Class-switched memory B-cells	BP
+xCell|Class-switched memory B-cells%NOVERSHTERN%1.txt	xCell	Class-switched memory B-cells%NOVERSHTERN%1.txt	True	Class-switched memory B-cells	BP
+xCell|Class-switched memory B-cells%NOVERSHTERN%2.txt	xCell	Class-switched memory B-cells%NOVERSHTERN%2.txt	True	Class-switched memory B-cells	BP
+xCell|Class-switched memory B-cells%NOVERSHTERN%3.txt	xCell	Class-switched memory B-cells%NOVERSHTERN%3.txt	True	Class-switched memory B-cells	BP
+xCell|DC%BLUEPRINT%1.txt	xCell	DC%BLUEPRINT%1.txt	True	DC	MY
+xCell|DC%BLUEPRINT%2.txt	xCell	DC%BLUEPRINT%2.txt	True	DC	MY
+xCell|DC%BLUEPRINT%3.txt	xCell	DC%BLUEPRINT%3.txt	True	DC	MY
+xCell|DC%FANTOM%1.txt	xCell	DC%FANTOM%1.txt	True	DC	MY
+xCell|DC%FANTOM%2.txt	xCell	DC%FANTOM%2.txt	True	DC	MY
+xCell|DC%FANTOM%3.txt	xCell	DC%FANTOM%3.txt	True	DC	MY
+xCell|DC%HPCA%1.txt	xCell	DC%HPCA%1.txt	True	DC	MY
+xCell|DC%HPCA%2.txt	xCell	DC%HPCA%2.txt	True	DC	MY
+xCell|DC%HPCA%3.txt	xCell	DC%HPCA%3.txt	True	DC	MY
+xCell|DC%IRIS%1.txt	xCell	DC%IRIS%1.txt	True	DC	MY
+xCell|DC%IRIS%2.txt	xCell	DC%IRIS%2.txt	True	DC	MY
+xCell|DC%IRIS%3.txt	xCell	DC%IRIS%3.txt	True	DC	MY
+xCell|Eosinophils%BLUEPRINT%1.txt	xCell	Eosinophils%BLUEPRINT%1.txt	True	Eosinophils	GR
+xCell|Eosinophils%BLUEPRINT%2.txt	xCell	Eosinophils%BLUEPRINT%2.txt	True	Eosinophils	GR
+xCell|Eosinophils%BLUEPRINT%3.txt	xCell	Eosinophils%BLUEPRINT%3.txt	True	Eosinophils	GR
+xCell|Eosinophils%FANTOM%1.txt	xCell	Eosinophils%FANTOM%1.txt	True	Eosinophils	GR
+xCell|Eosinophils%FANTOM%2.txt	xCell	Eosinophils%FANTOM%2.txt	True	Eosinophils	GR
+xCell|Eosinophils%FANTOM%3.txt	xCell	Eosinophils%FANTOM%3.txt	True	Eosinophils	GR
+xCell|Eosinophils%NOVERSHTERN%1.txt	xCell	Eosinophils%NOVERSHTERN%1.txt	True	Eosinophils	GR
+xCell|Eosinophils%NOVERSHTERN%2.txt	xCell	Eosinophils%NOVERSHTERN%2.txt	True	Eosinophils	GR
+xCell|Eosinophils%NOVERSHTERN%3.txt	xCell	Eosinophils%NOVERSHTERN%3.txt	True	Eosinophils	GR
+xCell|GMP%BLUEPRINT%1.txt	xCell	GMP%BLUEPRINT%1.txt	True	GMP	NR
+xCell|GMP%BLUEPRINT%2.txt	xCell	GMP%BLUEPRINT%2.txt	True	GMP	NR
+xCell|GMP%BLUEPRINT%3.txt	xCell	GMP%BLUEPRINT%3.txt	True	GMP	NR
+xCell|GMP%HPCA%1.txt	xCell	GMP%HPCA%1.txt	True	GMP	NR
+xCell|GMP%HPCA%2.txt	xCell	GMP%HPCA%2.txt	True	GMP	NR
+xCell|GMP%HPCA%3.txt	xCell	GMP%HPCA%3.txt	True	GMP	NR
+xCell|GMP%NOVERSHTERN%1.txt	xCell	GMP%NOVERSHTERN%1.txt	True	GMP	NR
+xCell|GMP%NOVERSHTERN%2.txt	xCell	GMP%NOVERSHTERN%2.txt	True	GMP	NR
+xCell|GMP%NOVERSHTERN%3.txt	xCell	GMP%NOVERSHTERN%3.txt	True	GMP	NR
+xCell|Macrophages M1%BLUEPRINT%1.txt	xCell	Macrophages M1%BLUEPRINT%1.txt	True	Macrophages M1	MY
+xCell|Macrophages M1%BLUEPRINT%2.txt	xCell	Macrophages M1%BLUEPRINT%2.txt	True	Macrophages M1	MY
+xCell|Macrophages M1%BLUEPRINT%3.txt	xCell	Macrophages M1%BLUEPRINT%3.txt	True	Macrophages M1	MY
+xCell|Macrophages M1%FANTOM%1.txt	xCell	Macrophages M1%FANTOM%1.txt	True	Macrophages M1	MY
+xCell|Macrophages M1%FANTOM%2.txt	xCell	Macrophages M1%FANTOM%2.txt	True	Macrophages M1	MY
+xCell|Macrophages M1%FANTOM%3.txt	xCell	Macrophages M1%FANTOM%3.txt	True	Macrophages M1	MY
+xCell|Macrophages M2%BLUEPRINT%1.txt	xCell	Macrophages M2%BLUEPRINT%1.txt	True	Macrophages M2	MY
+xCell|Macrophages M2%BLUEPRINT%2.txt	xCell	Macrophages M2%BLUEPRINT%2.txt	True	Macrophages M2	MY
+xCell|Macrophages M2%BLUEPRINT%3.txt	xCell	Macrophages M2%BLUEPRINT%3.txt	True	Macrophages M2	MY
+xCell|Macrophages M2%HPCA%1.txt	xCell	Macrophages M2%HPCA%1.txt	True	Macrophages M2	MY
+xCell|Macrophages M2%HPCA%2.txt	xCell	Macrophages M2%HPCA%2.txt	True	Macrophages M2	MY
+xCell|Macrophages M2%HPCA%3.txt	xCell	Macrophages M2%HPCA%3.txt	True	Macrophages M2	MY
+xCell|Macrophages%BLUEPRINT%1.txt	xCell	Macrophages%BLUEPRINT%1.txt	True	Macrophages	MY
+xCell|Macrophages%BLUEPRINT%2.txt	xCell	Macrophages%BLUEPRINT%2.txt	True	Macrophages	MY
+xCell|Macrophages%BLUEPRINT%3.txt	xCell	Macrophages%BLUEPRINT%3.txt	True	Macrophages	MY
+xCell|Macrophages%FANTOM%1.txt	xCell	Macrophages%FANTOM%1.txt	True	Macrophages	MY
+xCell|Macrophages%FANTOM%2.txt	xCell	Macrophages%FANTOM%2.txt	True	Macrophages	MY
+xCell|Macrophages%FANTOM%3.txt	xCell	Macrophages%FANTOM%3.txt	True	Macrophages	MY
+xCell|Macrophages%HPCA%1.txt	xCell	Macrophages%HPCA%1.txt	True	Macrophages	MY
+xCell|Macrophages%HPCA%2.txt	xCell	Macrophages%HPCA%2.txt	True	Macrophages	MY
+xCell|Macrophages%HPCA%3.txt	xCell	Macrophages%HPCA%3.txt	True	Macrophages	MY
+xCell|Macrophages%IRIS%1.txt	xCell	Macrophages%IRIS%1.txt	True	Macrophages	MY
+xCell|Macrophages%IRIS%2.txt	xCell	Macrophages%IRIS%2.txt	True	Macrophages	MY
+xCell|Macrophages%IRIS%3.txt	xCell	Macrophages%IRIS%3.txt	True	Macrophages	MY
+xCell|Mast cells%FANTOM%1.txt	xCell	Mast cells%FANTOM%1.txt	True	Mast cells	GR
+xCell|Mast cells%FANTOM%2.txt	xCell	Mast cells%FANTOM%2.txt	True	Mast cells	GR
+xCell|Mast cells%FANTOM%3.txt	xCell	Mast cells%FANTOM%3.txt	True	Mast cells	GR
+xCell|Memory B-cells%BLUEPRINT%1.txt	xCell	Memory B-cells%BLUEPRINT%1.txt	True	Memory B-cells	BP
+xCell|Memory B-cells%BLUEPRINT%2.txt	xCell	Memory B-cells%BLUEPRINT%2.txt	True	Memory B-cells	BP
+xCell|Memory B-cells%BLUEPRINT%3.txt	xCell	Memory B-cells%BLUEPRINT%3.txt	True	Memory B-cells	BP
+xCell|Memory B-cells%HPCA%1.txt	xCell	Memory B-cells%HPCA%1.txt	True	Memory B-cells	BP
+xCell|Memory B-cells%HPCA%2.txt	xCell	Memory B-cells%HPCA%2.txt	True	Memory B-cells	BP
+xCell|Memory B-cells%HPCA%3.txt	xCell	Memory B-cells%HPCA%3.txt	True	Memory B-cells	BP
+xCell|Memory B-cells%IRIS%1.txt	xCell	Memory B-cells%IRIS%1.txt	True	Memory B-cells	BP
+xCell|Memory B-cells%IRIS%2.txt	xCell	Memory B-cells%IRIS%2.txt	True	Memory B-cells	BP
+xCell|Memory B-cells%IRIS%3.txt	xCell	Memory B-cells%IRIS%3.txt	True	Memory B-cells	BP
+xCell|Monocytes%BLUEPRINT%1.txt	xCell	Monocytes%BLUEPRINT%1.txt	True	Monocytes	MY
+xCell|Monocytes%BLUEPRINT%2.txt	xCell	Monocytes%BLUEPRINT%2.txt	True	Monocytes	MY
+xCell|Monocytes%BLUEPRINT%3.txt	xCell	Monocytes%BLUEPRINT%3.txt	True	Monocytes	MY
+xCell|Monocytes%FANTOM%1.txt	xCell	Monocytes%FANTOM%1.txt	True	Monocytes	MY
+xCell|Monocytes%FANTOM%2.txt	xCell	Monocytes%FANTOM%2.txt	True	Monocytes	MY
+xCell|Monocytes%FANTOM%3.txt	xCell	Monocytes%FANTOM%3.txt	True	Monocytes	MY
+xCell|Monocytes%HPCA%1.txt	xCell	Monocytes%HPCA%1.txt	True	Monocytes	MY
+xCell|Monocytes%HPCA%2.txt	xCell	Monocytes%HPCA%2.txt	True	Monocytes	MY
+xCell|Monocytes%HPCA%3.txt	xCell	Monocytes%HPCA%3.txt	True	Monocytes	MY
+xCell|Monocytes%IRIS%1.txt	xCell	Monocytes%IRIS%1.txt	True	Monocytes	MY
+xCell|Monocytes%IRIS%2.txt	xCell	Monocytes%IRIS%2.txt	True	Monocytes	MY
+xCell|Monocytes%IRIS%3.txt	xCell	Monocytes%IRIS%3.txt	True	Monocytes	MY
+xCell|Monocytes%NOVERSHTERN%1.txt	xCell	Monocytes%NOVERSHTERN%1.txt	True	Monocytes	MY
+xCell|Monocytes%NOVERSHTERN%2.txt	xCell	Monocytes%NOVERSHTERN%2.txt	True	Monocytes	MY
+xCell|Monocytes%NOVERSHTERN%3.txt	xCell	Monocytes%NOVERSHTERN%3.txt	True	Monocytes	MY
+xCell|NK cells%BLUEPRINT%1.txt	xCell	NK cells%BLUEPRINT%1.txt	True	NK cells	TNK
+xCell|NK cells%BLUEPRINT%2.txt	xCell	NK cells%BLUEPRINT%2.txt	True	NK cells	TNK
+xCell|NK cells%BLUEPRINT%3.txt	xCell	NK cells%BLUEPRINT%3.txt	True	NK cells	TNK
+xCell|NK cells%FANTOM%1.txt	xCell	NK cells%FANTOM%1.txt	True	NK cells	TNK
+xCell|NK cells%FANTOM%2.txt	xCell	NK cells%FANTOM%2.txt	True	NK cells	TNK
+xCell|NK cells%FANTOM%3.txt	xCell	NK cells%FANTOM%3.txt	True	NK cells	TNK
+xCell|NK cells%HPCA%1.txt	xCell	NK cells%HPCA%1.txt	True	NK cells	TNK
+xCell|NK cells%HPCA%2.txt	xCell	NK cells%HPCA%2.txt	True	NK cells	TNK
+xCell|NK cells%HPCA%3.txt	xCell	NK cells%HPCA%3.txt	True	NK cells	TNK
+xCell|NK cells%IRIS%1.txt	xCell	NK cells%IRIS%1.txt	True	NK cells	TNK
+xCell|NK cells%IRIS%2.txt	xCell	NK cells%IRIS%2.txt	True	NK cells	TNK
+xCell|NK cells%IRIS%3.txt	xCell	NK cells%IRIS%3.txt	True	NK cells	TNK
+xCell|NK cells%NOVERSHTERN%1.txt	xCell	NK cells%NOVERSHTERN%1.txt	True	NK cells	TNK
+xCell|NK cells%NOVERSHTERN%2.txt	xCell	NK cells%NOVERSHTERN%2.txt	True	NK cells	TNK
+xCell|NK cells%NOVERSHTERN%3.txt	xCell	NK cells%NOVERSHTERN%3.txt	True	NK cells	TNK
+xCell|NKT%NOVERSHTERN%1.txt	xCell	NKT%NOVERSHTERN%1.txt	True	NKT	TNK
+xCell|NKT%NOVERSHTERN%2.txt	xCell	NKT%NOVERSHTERN%2.txt	True	NKT	TNK
+xCell|NKT%NOVERSHTERN%3.txt	xCell	NKT%NOVERSHTERN%3.txt	True	NKT	TNK
+xCell|Neutrophils%BLUEPRINT%1.txt	xCell	Neutrophils%BLUEPRINT%1.txt	True	Neutrophils	GR
+xCell|Neutrophils%BLUEPRINT%2.txt	xCell	Neutrophils%BLUEPRINT%2.txt	True	Neutrophils	GR
+xCell|Neutrophils%BLUEPRINT%3.txt	xCell	Neutrophils%BLUEPRINT%3.txt	True	Neutrophils	GR
+xCell|Neutrophils%FANTOM%1.txt	xCell	Neutrophils%FANTOM%1.txt	True	Neutrophils	GR
+xCell|Neutrophils%FANTOM%2.txt	xCell	Neutrophils%FANTOM%2.txt	True	Neutrophils	GR
+xCell|Neutrophils%FANTOM%3.txt	xCell	Neutrophils%FANTOM%3.txt	True	Neutrophils	GR
+xCell|Neutrophils%HPCA%1.txt	xCell	Neutrophils%HPCA%1.txt	True	Neutrophils	GR
+xCell|Neutrophils%HPCA%2.txt	xCell	Neutrophils%HPCA%2.txt	True	Neutrophils	GR
+xCell|Neutrophils%HPCA%3.txt	xCell	Neutrophils%HPCA%3.txt	True	Neutrophils	GR
+xCell|Neutrophils%IRIS%1.txt	xCell	Neutrophils%IRIS%1.txt	True	Neutrophils	GR
+xCell|Neutrophils%IRIS%2.txt	xCell	Neutrophils%IRIS%2.txt	True	Neutrophils	GR
+xCell|Neutrophils%IRIS%3.txt	xCell	Neutrophils%IRIS%3.txt	True	Neutrophils	GR
+xCell|Plasma cells%BLUEPRINT%1.txt	xCell	Plasma cells%BLUEPRINT%1.txt	True	Plasma cells	BP
+xCell|Plasma cells%BLUEPRINT%2.txt	xCell	Plasma cells%BLUEPRINT%2.txt	True	Plasma cells	BP
+xCell|Plasma cells%BLUEPRINT%3.txt	xCell	Plasma cells%BLUEPRINT%3.txt	True	Plasma cells	BP
+xCell|Plasma cells%HPCA%1.txt	xCell	Plasma cells%HPCA%1.txt	True	Plasma cells	BP
+xCell|Plasma cells%HPCA%2.txt	xCell	Plasma cells%HPCA%2.txt	True	Plasma cells	BP
+xCell|Plasma cells%HPCA%3.txt	xCell	Plasma cells%HPCA%3.txt	True	Plasma cells	BP
+xCell|Plasma cells%IRIS%1.txt	xCell	Plasma cells%IRIS%1.txt	True	Plasma cells	BP
+xCell|Plasma cells%IRIS%2.txt	xCell	Plasma cells%IRIS%2.txt	True	Plasma cells	BP
+xCell|Plasma cells%IRIS%3.txt	xCell	Plasma cells%IRIS%3.txt	True	Plasma cells	BP
+xCell|Tgd cells%HPCA%1.txt	xCell	Tgd cells%HPCA%1.txt	True	Tgd cells	TNK
+xCell|Tgd cells%HPCA%2.txt	xCell	Tgd cells%HPCA%2.txt	True	Tgd cells	TNK
+xCell|Tgd cells%HPCA%3.txt	xCell	Tgd cells%HPCA%3.txt	True	Tgd cells	TNK
+xCell|Th1 cells%IRIS%1.txt	xCell	Th1 cells%IRIS%1.txt	True	Th1 cells	TNK
+xCell|Th1 cells%IRIS%2.txt	xCell	Th1 cells%IRIS%2.txt	True	Th1 cells	TNK
+xCell|Th1 cells%IRIS%3.txt	xCell	Th1 cells%IRIS%3.txt	True	Th1 cells	TNK
+xCell|Th2 cells%IRIS%1.txt	xCell	Th2 cells%IRIS%1.txt	True	Th2 cells	TNK
+xCell|Th2 cells%IRIS%2.txt	xCell	Th2 cells%IRIS%2.txt	True	Th2 cells	TNK
+xCell|Th2 cells%IRIS%3.txt	xCell	Th2 cells%IRIS%3.txt	True	Th2 cells	TNK
+xCell|Tregs%BLUEPRINT%1.txt	xCell	Tregs%BLUEPRINT%1.txt	True	Tregs	TNK
+xCell|Tregs%BLUEPRINT%2.txt	xCell	Tregs%BLUEPRINT%2.txt	True	Tregs	TNK
+xCell|Tregs%BLUEPRINT%3.txt	xCell	Tregs%BLUEPRINT%3.txt	True	Tregs	TNK
+xCell|Tregs%FANTOM%1.txt	xCell	Tregs%FANTOM%1.txt	True	Tregs	TNK
+xCell|Tregs%FANTOM%2.txt	xCell	Tregs%FANTOM%2.txt	True	Tregs	TNK
+xCell|Tregs%FANTOM%3.txt	xCell	Tregs%FANTOM%3.txt	True	Tregs	TNK
+xCell|Tregs%HPCA%1.txt	xCell	Tregs%HPCA%1.txt	True	Tregs	TNK
+xCell|Tregs%HPCA%2.txt	xCell	Tregs%HPCA%2.txt	True	Tregs	TNK
+xCell|Tregs%HPCA%3.txt	xCell	Tregs%HPCA%3.txt	True	Tregs	TNK
+xCell|aDC%HPCA%1.txt	xCell	aDC%HPCA%1.txt	True	aDC	MY
+xCell|aDC%HPCA%2.txt	xCell	aDC%HPCA%2.txt	True	aDC	MY
+xCell|aDC%HPCA%3.txt	xCell	aDC%HPCA%3.txt	True	aDC	MY
+xCell|aDC%IRIS%1.txt	xCell	aDC%IRIS%1.txt	True	aDC	MY
+xCell|aDC%IRIS%2.txt	xCell	aDC%IRIS%2.txt	True	aDC	MY
+xCell|aDC%IRIS%3.txt	xCell	aDC%IRIS%3.txt	True	aDC	MY
+xCell|cDC%HPCA%1.txt	xCell	cDC%HPCA%1.txt	True	cDC	MY
+xCell|cDC%HPCA%2.txt	xCell	cDC%HPCA%2.txt	True	cDC	MY
+xCell|cDC%HPCA%3.txt	xCell	cDC%HPCA%3.txt	True	cDC	MY
+xCell|cDC%NOVERSHTERN%1.txt	xCell	cDC%NOVERSHTERN%1.txt	True	cDC	MY
+xCell|cDC%NOVERSHTERN%2.txt	xCell	cDC%NOVERSHTERN%2.txt	True	cDC	MY
+xCell|cDC%NOVERSHTERN%3.txt	xCell	cDC%NOVERSHTERN%3.txt	True	cDC	MY
+xCell|iDC%HPCA%1.txt	xCell	iDC%HPCA%1.txt	True	iDC	MY
+xCell|iDC%HPCA%2.txt	xCell	iDC%HPCA%2.txt	True	iDC	MY
+xCell|iDC%HPCA%3.txt	xCell	iDC%HPCA%3.txt	True	iDC	MY
+xCell|naive B-cells%BLUEPRINT%1.txt	xCell	naive B-cells%BLUEPRINT%1.txt	True	naive B-cells	BP
+xCell|naive B-cells%BLUEPRINT%2.txt	xCell	naive B-cells%BLUEPRINT%2.txt	True	naive B-cells	BP
+xCell|naive B-cells%BLUEPRINT%3.txt	xCell	naive B-cells%BLUEPRINT%3.txt	True	naive B-cells	BP
+xCell|naive B-cells%HPCA%1.txt	xCell	naive B-cells%HPCA%1.txt	True	naive B-cells	BP
+xCell|naive B-cells%HPCA%2.txt	xCell	naive B-cells%HPCA%2.txt	True	naive B-cells	BP
+xCell|naive B-cells%HPCA%3.txt	xCell	naive B-cells%HPCA%3.txt	True	naive B-cells	BP
+xCell|naive B-cells%NOVERSHTERN%1.txt	xCell	naive B-cells%NOVERSHTERN%1.txt	True	naive B-cells	BP
+xCell|naive B-cells%NOVERSHTERN%2.txt	xCell	naive B-cells%NOVERSHTERN%2.txt	True	naive B-cells	BP
+xCell|naive B-cells%NOVERSHTERN%3.txt	xCell	naive B-cells%NOVERSHTERN%3.txt	True	naive B-cells	BP
+xCell|pDC%FANTOM%1.txt	xCell	pDC%FANTOM%1.txt	True	pDC	MY
+xCell|pDC%FANTOM%2.txt	xCell	pDC%FANTOM%2.txt	True	pDC	MY
+xCell|pDC%FANTOM%3.txt	xCell	pDC%FANTOM%3.txt	True	pDC	MY
+xCell|pDC%NOVERSHTERN%1.txt	xCell	pDC%NOVERSHTERN%1.txt	True	pDC	MY
+xCell|pDC%NOVERSHTERN%2.txt	xCell	pDC%NOVERSHTERN%2.txt	True	pDC	MY
+xCell|pDC%NOVERSHTERN%3.txt	xCell	pDC%NOVERSHTERN%3.txt	True	pDC	MY
+xCell|pro B-cells%HPCA%1.txt	xCell	pro B-cells%HPCA%1.txt	True	pro B-cells	BP
+xCell|pro B-cells%HPCA%2.txt	xCell	pro B-cells%HPCA%2.txt	True	pro B-cells	BP
+xCell|pro B-cells%HPCA%3.txt	xCell	pro B-cells%HPCA%3.txt	True	pro B-cells	BP
+xCell|pro B-cells%NOVERSHTERN%1.txt	xCell	pro B-cells%NOVERSHTERN%1.txt	True	pro B-cells	BP
+xCell|pro B-cells%NOVERSHTERN%2.txt	xCell	pro B-cells%NOVERSHTERN%2.txt	True	pro B-cells	BP
+xCell|pro B-cells%NOVERSHTERN%3.txt	xCell	pro B-cells%NOVERSHTERN%3.txt	True	pro B-cells	BP

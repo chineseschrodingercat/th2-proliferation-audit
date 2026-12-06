@@ -1,0 +1,8 @@
+table	source	rows
+a_captured_signature_UMIs.tsv	Results/round06/P1/all10/patient_sources.tsv.gz	202
+a_cohort_median_outside_T_NK.tsv	Results/round06/P1/all10/patient_sources.tsv.gz	10
+a_T_cell_only_attribution_four_cohorts.tsv	Results/round04/T4/Th2_nonT_by_patient.tsv	105
+b_per_cell_expression_ccRCC.tsv	Results/renal_cell_sources/equal_cell_sensitivity.tsv | Results/round04/T4/Th2_nonT_by_patient.tsv	14
+c_cohort_tracking.tsv	Results/round06/P1/all10/tracking.tsv	40
+c_pooled_tracking.tsv	Results/round06/P1/all10/pooled_tracking.tsv	4
+d_matched_breast_bulk.tsv	Results/round05/P1/Wu_matched24.tsv	8

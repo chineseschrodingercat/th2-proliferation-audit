@@ -1,0 +1,4 @@
+table	source	rows
+a_paired_attenuation_by_cancer.tsv	Results/round04/T1/gate_by_cancer.tsv | Results/round04/T1/paired_bootstrap.tsv | Results/round04/T1/null_survival.tsv	22
+b_adverse_full_score_cancers.tsv	Results/round04/T1/gate_by_cancer.tsv	9
+c_pooled_estimate_sensitivity.tsv	Results/round04/T1/paired_random_effects.tsv | Results/round04/T1/leave_one_cancer_out.tsv | Results/round04/T1/all_estimable_meta_sensitivity.tsv | Results/round04/T1/signed_input_gate_sensitivity.tsv	7

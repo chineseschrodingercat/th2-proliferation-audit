@@ -1,0 +1,5 @@
+table	source	rows
+a_published_Th2_missense.tsv	Results/three_cohorts/Sen2016/figure3b_KIRC_published_scores_mutations.tsv	412
+a_summary.tsv	Results/three_cohorts/Sen2016/figure3b_KIRC_summary.tsv	1
+a_historical_score_agreement.tsv	Results/three_cohorts/Sen2016/historical_GSVA_agreement.tsv	1
+b_senbabaoglu_DSS_models.tsv	Results/three_cohorts/Sen2016/survival.tsv	18

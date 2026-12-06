@@ -1,0 +1,17 @@
+{
+  "T1_Cox_coefficients_checked": 44,
+  "T1_max_Cox_beta_error": 6.3821077311843055e-09,
+  "independent_REML_difference": 7.359317322208625e-11,
+  "random_set_draws_checked": 99000,
+  "PRCC_subtype_beta_error": 2.655187181233032e-11,
+  "family_overlap_pairs_independently_checked": 2000,
+  "T4_paired_correlations_checked": 33,
+  "Neo_valid_strict_pairs": {
+    "E2F_TARGETS": 23,
+    "T_cells": 22,
+    "Th2_candidate8": 15,
+    "Th2_full": 8,
+    "Th2_remaining": 0
+  },
+  "new_lab_RB1_interactions_checked": 10
+}

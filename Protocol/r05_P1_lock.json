@@ -1,0 +1,11 @@
+{
+  "utc": "2026-12-05T06:45:45.874544+00:00",
+  "P0_decision": "Proceed. Aybey and ConsensusTME overlap directly in immune classification and patient tracking respectively. Neither presented the multi-family member-level origin or the complete per-signature tracking audit. Kreis used other signatures.",
+  "sha256": {
+    "Protocol/任务单_05.md": "24f42ca8152f5e5e95488790224b959572f35eeec80f5354ef616e564eb2024f",
+    "Protocol/r05_analysis.md": "d8c71d2d22483096906d56b5a7207b665617c34c3c1214e578885a00ff2f5699",
+    "Protocol/r05_signature_targets.tsv": "24cc152b1731711809dc9f58371952371ec9935442b37528da13c8e312aca83f",
+    "Protocol/r05_cell_labels.tsv": "361c67df742256d61ba1488551b24a09fdcc38be1e31bd4fc8e6c7d7892dbb06",
+    "Source code/r05_metadata.py": "c1fcef4b60d74394e2f067b2b0c7e6598b301ea04ef13e58eb11add3a3c9b344"
+  }
+}
